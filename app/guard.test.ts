@@ -3,7 +3,7 @@ import assert from "node:assert";
 import { rmSync } from "node:fs";
 import { decide, refund } from "./guard.ts";
 
-const today = new Date("2026-12-29");
+const today = new Date();
 
 test("policy decisions", () => {
   const expected = { A100: "approve", A101: "refuse", A102: "refuse", A103: "escalate", A104: "escalate", FAKE: "escalate" };
