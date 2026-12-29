@@ -5,3 +5,6 @@
 node_modules/
 dist/
 .env
+
+ledger.json
+.omega/tool-permissions.json

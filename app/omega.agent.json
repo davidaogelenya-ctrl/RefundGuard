@@ -10,7 +10,8 @@
   "tools": [
     "approval_request",
     "search_docs",
-    "create_ticket"
+    "create_ticket",
+    "refundguard_process_refund"
   ],
   "skills": [
     "approval-aware-execution"
