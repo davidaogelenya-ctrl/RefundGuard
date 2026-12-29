@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/app.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/app.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "app-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "app-framework",
+            "role": "baseline",
+            "workflowId": "app-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/app-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "app-framework-app-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "app-framework",
+        "optimizer": "workflow",
+        "workflowId": "app-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/app-framework-app-workflow-workflow-eval.json"
+  ]
+}

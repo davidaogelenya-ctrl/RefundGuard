@@ -1,0 +1,9 @@
+# Written by omega init, for pnpm.
+packages:
+  - "."
+# esbuild (tsx brings it) works without its build script, so pnpm does not run it. pnpm 11 and later end an
+# install with an error while this answer is missing.
+allowBuilds:
+  esbuild: false
+ignoredBuiltDependencies:
+  - esbuild

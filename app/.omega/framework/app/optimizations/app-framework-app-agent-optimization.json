@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "description": "Baseline candidate generated from a code-first Omega agent.",
+      "id": "app-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "agentId": "app",
+            "bundleId": "app-framework",
+            "role": "baseline"
+          }
+        }
+      },
+      "spec": "../agents/app.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedScenarios": 0,
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "evalSuites": [
+    "../evals/app-framework-app-agent-eval.json"
+  ],
+  "id": "app-framework-app-agent-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "agentId": "app",
+        "bundleId": "app-framework",
+        "optimizer": "agent"
+      }
+    }
+  }
+}
