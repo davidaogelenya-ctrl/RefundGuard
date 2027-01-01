@@ -8,3 +8,5 @@ dist/
 
 ledger.json
 .omega/tool-permissions.json
+
+.venv/

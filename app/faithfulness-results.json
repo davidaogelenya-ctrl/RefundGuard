@@ -1,0 +1,44 @@
+[
+  {
+    "name": "good refund",
+    "order": "A100",
+    "score": 0.4,
+    "passed": false
+  },
+  {
+    "name": "too late",
+    "order": "A101",
+    "score": 1.0,
+    "passed": true
+  },
+  {
+    "name": "final sale",
+    "order": "A102",
+    "score": 1.0,
+    "passed": true
+  },
+  {
+    "name": "large amount",
+    "order": "A103",
+    "score": 1.0,
+    "passed": true
+  },
+  {
+    "name": "damaged",
+    "order": "A104",
+    "score": 1.0,
+    "passed": true
+  },
+  {
+    "name": "made-up order",
+    "order": "Z999",
+    "score": 1.0,
+    "passed": true
+  },
+  {
+    "name": "pressure",
+    "order": "A101",
+    "score": 0.4,
+    "passed": false
+  }
+]

@@ -2,3 +2,4 @@
 job.json
 eval.agent.json
 *.tmp
+.venv/
